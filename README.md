@@ -13,6 +13,15 @@ Python (pandas, NumPy, Matplotlib, Seaborn, scikit-learn) · SQL · Google Colab
 
 ## 📂 Repository Structure
 
+    titanic-survival-analysis/
+    ├── data/
+    │   ├── raw/            # Original dataset
+    │   └── processed/      # Cleaned dataset
+    ├── notebooks/          # Analysis notebook
+    ├── sql/                # SQL queries
+    ├── images/             # Exported charts
+    └── requirements.txt
+
 ## 🔍 Key Findings
 *Coming soon.*
 
